@@ -4,7 +4,7 @@ API keys are secured server-side with Next.js' server components. See [Mailchimp
 
 ## To add a subscriber
 
-Use `addListMember(email_address: string)` from [addMailchimpSubscriber.ts](src/lib/addMailchimpSubscriber.ts).
+Use `addListMember(email_address: string)` from [addMailchimpSubscriber.ts](../blob/master/src/lib/addMailchimpSubscriber.ts).
 
 ## Removing subscribers
 
