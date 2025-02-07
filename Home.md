@@ -1,5 +1,5 @@
 Welcome to the MindVista wiki!
 
-Contributors, see [CONTRIBUTING.md](../blob/master/CONTRIBUTING.md). 
+**THIS WIKI IS UNDERGOING CONSTRUCTION.**
 
-[Skip to documentation.](./Documentation)
+Contributors, see [CONTRIBUTING.md](../blob/master/CONTRIBUTING.md).
