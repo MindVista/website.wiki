@@ -10,4 +10,5 @@
 * [Github Actions](./Github-Actions)
 * [Backups](./Backups)
 * [Common Errors](./Common-Errors)
+* [Miscellaneous](./Miscellaneous)
 * [Archived Documentation](./Archived-Documentation)
