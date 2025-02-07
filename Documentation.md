@@ -19,28 +19,6 @@ Not all dependencies are listed above. Run `npm list` for all dependencies.
 
 See Tailwind CSS' [Typography plugin](https://github.com/tailwindlabs/tailwindcss-typography) for a set of prose classes to style Rich Text from Payload.
 
-## Rendering
-
-### Static Routing
-
-All routes are statically generated on build, by default. If a page is not mentioned below as dynamically routed, it is statically routed (caution as the below is currently a WIP).
-
-### Dynamic Routes
-
-Coming soon...in the meantime, see Next.js' documentation on [Dynamic Routing](https://nextjs.org/docs/app/building-your-application/routing/dynamic-routes).
-
-### Static Rendering (aka SSG in the Pages router)
-
-Coming soon...in the meantime, see Next.js' documentation on [Static Rendering](https://nextjs.org/docs/app/building-your-application/rendering/server-components#static-rendering-default).
-
-### Incremental Static Regeneration (ISR)
-
-Coming soon...in the meantime, see Next.js' documentation on [ISR](https://nextjs.org/docs/app/building-your-application/data-fetching/incremental-static-regeneration).
-
-### Dynamic Rendering (aka SSR in the Pages router)
-
-Coming soon...in the meantime, see Next.js' documentation on [Dynamic Rendering](https://nextjs.org/docs/app/building-your-application/rendering/server-components#dynamic-rendering).
-
 ## Integrations
 
 ### Mailchimp
