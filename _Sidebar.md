@@ -1,10 +1,9 @@
 # Overview
-
 * [Home](./)
 
-
-# [Documentation](./Documentation)
+# Documentation
 * [Commit Guidelines](./Commit-Guidelines)
+* [Styling](./Styling)
 * [Payload CMS](./Payload-CMS)
 * [Routing](./Routing)
 * [Rendering](./Rendering)
