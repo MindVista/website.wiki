@@ -1,4 +1,4 @@
-## Error Handling / Common Errors
+## Common Errors
 
 ### Dynamic APIs are Asynchronous
 
