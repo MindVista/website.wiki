@@ -59,30 +59,6 @@ Unless explicitly stated below, a collection does not allow for versioning nor d
 
 See Tailwind CSS' [Typography plugin](https://github.com/tailwindlabs/tailwindcss-typography) for a set of prose classes to style Rich Text from Payload.
 
-## Layouts
-
-There are 3 main layouts, [`RootLayout`](src/app/layout.tsx), [`AppLayout`](<src/app/(app)/layout.tsx>) and [`PageLayout`](<src/app/(app)/(pages)/layout.tsx>)
-
-```bash
-app
-└── (app)
-    ├── (pages)
-        └── layout.tsx # PageLayout
-    └── layout.tsx # AppLayout
-├── (payload)
-    └── layout.tsx # Payload's layout for the admin panel
-├── layout.tsx # RootLayout
-└── not-found.tsx # Acts as if it's under PageLayout (manually enforced)
-```
-
-The `RootLayout` contains nothing but it's children. Adding anything more will break Payload's admin panel.
-
-### Note about `not-found.tsx`
-
-`not-found.tsx` ONLY renders at the top level of `app/`. For that reason, we must extract the RootLayout to also be in said directory, to support `not-found.tsx`.
-
-Thus, `not-found.tsx` mirrors the code found in `AppLayout` and `PageLayout` to "act" as if it fits under the `(pages)` route group. It's not a pretty solution but this is the workaround Next.js allows when working with Payload CMS. With that being said, it is necessary that any changes made to the `AppLayout` or the `PageLayout` are (manually) mirrored in [`not-found.tsx`](src/app/not-found.tsx), and vice versa.
-
 ## Rendering
 
 ### Static Routing
