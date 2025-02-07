@@ -1,7 +1,6 @@
+# Search Engine Optimization (SEO)
 
-## Search Engine Optimization (SEO)
-
-### Pages
+## Pages
 
 SEO titles and meta descriptions for each page are pulled from Payload's `Pages` collection.
 
@@ -22,6 +21,6 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 ```
 
-#### Clubs & Resources
+### Clubs & Resources
 
 SEO title and description are respectively pulled from the `title` and `description` fields of Payload's `Clubs` or `Resources` collection.
