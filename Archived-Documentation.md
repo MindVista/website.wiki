@@ -1,5 +1,3 @@
-# Archived Documentation
-
 For documentation which may no longer be relevant.
 
 ### Bulk Importing to Payload
