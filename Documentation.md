@@ -56,16 +56,3 @@ Use `addListMember(email_address: string)` from [addMailchimpSubscriber.ts](src/
 Please ARCHIVE subscribers. Do not permanently delete a user unless they have requested their data deleted. If a user is permanently deleted; they will not be able to resubcribe with the same email using our newsletter form.
 
 See this [StackOverflow explanation](https://stackoverflow.com/a/52376496/) and Mailchimp's [official documentation](https://mailchimp.com/help/delete-contacts/#Archive_vs._Remove).
-
-## Favicon
-
-All related files:
-
-- [public/web-app-manifest-192x192.png](public/web-app-manifest-192x192.png)
-- [public/web-app-manifest-512x512.png](public/web-app-manifest-512x512.png)
-- [src/app/apple-icon.png](src/app/apple-icon.png)
-- [src/app/favicon.ico](src/app/favicon.ico)
-- [src/app/icon.svg](src/app/icon.svg)
-- [src/app/manifest.json](src/app/manifest.json)
-
-
