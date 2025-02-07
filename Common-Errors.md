@@ -1,6 +1,6 @@
-## Common Errors
+# Common Errors
 
-### Dynamic APIs are Asynchronous
+## Dynamic APIs are Asynchronous
 
 Read [Dynamic APIs are Asynchronous](https://nextjs.org/docs/messages/sync-dynamic-apis) and run
 
@@ -14,7 +14,7 @@ Then commit
 git commit -m "fix: sync dynamic APIs"
 ```
 
-### Type errors in src/app/(payload)/
+## Type errors in src/app/(payload)/
 
 Do not edit any files in the `(payload)` folder, with the exception of `custom.scss` and `layout.tsx`. To address any type issues, consider upgrading Payload to the latest version. **CAUTION:** Verify that the project is already on the latest version of Payload before proceeding. Upgrading without this confirmation could introduce unexpected issues, so ensure the decision to upgrade is made carefully. If upgrading is not feasible, explore alternative solutions.
 
