@@ -1,35 +1,5 @@
 # Documentation
 
-## Table of Contents
-
-0. [General Guidelines](#general-guidelines)
-    1. [Commit Guidelines](#conventional-commit-guidelines)
-1. [Stack](#stack)
-2. [Payload CMS](#payload-cms)
-3. [Styling](#styling)
-    1. [Colours](#colours)
-    2. [Lexical Rich Text (Payload)](#payload-cms-lexical-rich-text)
-4. [Layouts](#layouts)
-5. [Routing and Rendering](#rendering)
-    1. [Static Routes](#static-routing)
-    2. [Dynamic Routes](#dynamic-routes)
-    3. [Static Rendering](#static-rendering-aka-ssg-in-the-pages-router)
-    4. [ISR](#incremental-static-regeneration-isr)
-    5. [Dynamic Rendering](#dynamic-rendering-aka-ssr-in-the-pages-router)
-6. [GitHub Actions](#github-actions)
-    1. [Reusable Workflows](#reusable-workflows)
-    2. [On Pull / PR](#on-pull--pr)
-    3. [Scheduled Workflows](#scheduled-workflows)
-7. [Search Engine Optimization](#search-engine-optimization-seo)
-    1. [Pages](#pages)
-        1. [Clubs and Resources](#clubs--resources)
-8. [Integrations](#integrations)
-    1. [Mailchimp](#mailchimp)
-9. [Error Handling / Common Errors](#error-handling--common-errors)
-10. [Backups](#postgresql-backups-with-aws-s3)
-11. [Favicon](#favicon)
-12. [Archived Documentation](#archived-documentation)
-
 ## Stack
 
 - Payload CMS
@@ -96,17 +66,6 @@ Use `addListMember(email_address: string)` from [addMailchimpSubscriber.ts](src/
 Please ARCHIVE subscribers. Do not permanently delete a user unless they have requested their data deleted. If a user is permanently deleted; they will not be able to resubcribe with the same email using our newsletter form.
 
 See this [StackOverflow explanation](https://stackoverflow.com/a/52376496/) and Mailchimp's [official documentation](https://mailchimp.com/help/delete-contacts/#Archive_vs._Remove).
-
-## PostgreSQL Backups with AWS S3
-
-Originally set up with [these instructions](https://joshstrange.com/2024/04/26/nightly-postgres-backups-via-github-actions/) on Friday, January 17, 2025.
-
-### Backups
-
-- **Schedule**: Backups are made nightly at 03:42 EST with Github Actions. See the [workflow]().
-- **Lifecycle**:
-    - Current versions of objects will be [expired](https://docs.aws.amazon.com/AmazonS3/latest/userguide/lifecycle-expire-general-considerations.html) 30 days after object creation.
-    - Noncurrent versions of objects will be [permanently deleted](https://docs.aws.amazon.com/AmazonS3/latest/userguide/intro-lifecycle-rules.html) after 90 days; 10 of the newest noncurrent versions are retained.
 
 ## Favicon
 
