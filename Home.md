@@ -1,1 +1,1 @@
-Welcome to the mindvista wiki!
+Welcome to the MindVista wiki!
