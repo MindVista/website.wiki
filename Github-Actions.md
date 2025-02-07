@@ -1,8 +1,8 @@
-## GitHub Actions
+# GitHub Actions
 
-### Reusable Workflows
+## Reusable Workflows
 
-#### Vercel Production Deployment
+### Vercel Production Deployment
 
 - **Name**: Vercel Production Deployment
 - **File**: [`vercel-deploy-prod.yml`](../blob/master/.github/workflows/vercel-deploy-prod.yml)
@@ -20,7 +20,7 @@
             4. **Build Project Artifacts**: Builds the project artifacts for production.
             5. **Deploy to Vercel**: Deploys the prebuilt project artifacts to Vercel production.
 
-#### CommitLint
+### CommitLint
 
 - **Name**: CommitLint
 - **File**: [`commitlint.yml`](../blob/master/.github/workflows/commitlint.yml)
@@ -38,9 +38,9 @@
             4. **Install Dependencies**: Installs project dependencies using `npm ci`.
             5. **Validate Commits**: Uses `npx commitlint` to validate commit messages between the current and previous commits.
 
-### On Pull / PR
+## On Pull / PR
 
-#### Lint Commits on Non-Master Branches
+### Lint Commits on Non-Master Branches
 
 - **Name**: Lint Commits on Non-Master Branches
 - **File**: [`commitlint-other-branches.yml`](../blob/master/.github/workflows/commitlint-other-branches.yml)
@@ -50,7 +50,7 @@
     - **commitlint**:
         - Uses the reusable workflow [`commitlint.yml`](../blob/master/.github/workflows/commitlint.yml) to validate commit messages.
 
-#### Lint, Build, and Deploy to Vercel
+### Lint, Build, and Deploy to Vercel
 
 - **Name**: Lint, Build, and Deploy to Vercel
 - **File**: [`deploy-master.yml`](../blob/master/.github/workflows/deploy-master.yml)
@@ -64,9 +64,9 @@
         - Depends on the `commitlint` job, ensuring that commit linting must pass before deployment.
         - Uses the reusable workflow [`vercel-deploy-prod.yml`](../blob/master/.github/workflows/vercel-deploy-prod.yml) to deploy to Vercel production.
 
-### Scheduled Workflows
+## Scheduled Workflows
 
-#### Backup Payload / PostgreSQL Database
+### Backup Payload / PostgreSQL Database
 
 - **Name**: Backup Payload / PostgreSQL Database
 - **File**: [`backup.yml`](../blob/master/.github/workflows/backup.yml)
