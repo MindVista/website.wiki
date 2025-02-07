@@ -52,6 +52,6 @@ These commit guidelines are remotely enforced and deployment will be blocked if 
 
 To prevent "bad" commit messages from reaching the remote server in the first place, we use [Husky](https://typicode.github.io/husky/) to run [commitlint](https://commitlint.js.org/guides/ci-setup.html) on every commit attempt. Husky is already installed locally as a dev dependency when you clone this repo.
 
-You do not need to take any action here, but be aware of what is going on here and do not modify anything in [/.husky/](/.husky/).
+You do not need to take any action here, but be aware of what is going on here and do not modify anything in [/.husky/](../blob/master/.husky/).
 
-If you would like to add additional commit types, you may edit [/.commitlintrc.ts](/.commitlintrc.ts), and of course remember to update the documentation here. You should however, not have to do this. Take caution.
+If you would like to add additional commit types, you may edit [/.commitlintrc.ts](../blob/master/.commitlintrc.ts), and of course remember to update the documentation here. You should however, not have to do this. Take caution.
