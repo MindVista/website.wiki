@@ -8,6 +8,7 @@ Unless explicitly stated below, any collection/global does not allow for version
 
 - Legal (drafting enabled)
 - Holistic Wellness Page (drafting disabled)
+- Sponsor Page (drafting enabled)
 
 ## Permissions
 All roles and permissions are defined in [`access.ts`](../src/lib/access.ts).
