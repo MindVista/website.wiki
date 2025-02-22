@@ -6,9 +6,9 @@ This project runs on [Payload CMS](https://payloadcms.com/docs/getting-started/w
 
 Unless explicitly stated below, any collection/global does not allow for versioning nor drafting. (Note that drafting is dependent on versioning being enabled.)
 
-- Legal (drafting enabled)
-- Holistic Wellness Page (drafting disabled)
-- Sponsor Page (drafting enabled)
+- **Legal** _(drafting enabled)_
+- **Holistic Wellness Page** _(drafting disabled)_
+- **Sponsor Page** _(drafting enabled)_
 
 ## Permissions
 All roles and permissions are defined in [`access.ts`](../src/lib/access.ts).
