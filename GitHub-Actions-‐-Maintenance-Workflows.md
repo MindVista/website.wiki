@@ -4,9 +4,9 @@ This page covers workflows for automated maintenance tasks. For deployment-relat
 
 ## Scheduled Workflows
 
-### Backup Payload's PostgreSQL Database ([`backup.yml`](../blob/master/.github/workflows/backup-payload.yml))
+### Backup Payload's PostgreSQL Database ([`backup-payload.yml`](../blob/master/.github/workflows/backup-payload.yml))
 
-- **Name**: Backup Payload / PostgreSQL Database
-- **Description**: This workflow creates nightly backups of the PostgreSQL database and stores them in AWS S3.
-- **Schedule**: Backups are made nightly at 03:42 EST.
+- **Name**: Backup Payload Database to S3
+- **Description**: Creates backups of Payload's PostgreSQL database and stores them in AWS S3.
+- **Schedule**: Backups are made every 30 minutes (at every 30th minute), adhering to the cron expression `*/30 * * * *`.
 - **More information**: See [PostgreSQL Backups with AWS S3](./Backups#postgresql-backups-with-aws-s3).
