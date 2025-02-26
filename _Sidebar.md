@@ -8,8 +8,10 @@
 * [Routing](./Routing)
 * [Rendering](./Rendering)
 * [Search Engine Optimization](./Search-Engine-Optimization)
-* [Github Actions](./Github-Actions)
-* [Backups](./Backups)
+* CI/CD Pipelines
+  * [GH Actions - Deployment Workflows](./GitHub-Actions-‐-Deployment-Workflows)
+  * [GH Actions - Maintenance Workflows](./GitHub-Actions-‐-Maintenance-Workflows)
+  * [Backups](./Backups)
 * [Common Errors](./Common-Errors)
 * [Miscellaneous](./Miscellaneous)
 
