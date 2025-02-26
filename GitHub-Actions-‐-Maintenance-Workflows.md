@@ -1,6 +1,6 @@
 # Maintenance Workflows
 
-This page covers workflows for automated maintenance tasks. For deployment-related workflows, refer to Deployment Workflows.
+This page covers workflows for automated maintenance tasks. For deployment-related workflows, refer to [Deployment Workflows](./GitHub-Actions-‐-Deployment-Workflows).
 
 ## Scheduled Workflows
 
