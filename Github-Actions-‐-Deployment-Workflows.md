@@ -2,142 +2,52 @@
 
 This page covers workflows for deployments and PR checks. For maintenance workflows like backups, refer to [Maintenance Workflows](./GitHub-Actions-‐-Maintenance-Workflows).
 
-## Core Workflows
+## PR Checks ([`pr-checks.yml`](../blob/master/.github/workflows/pr-checks.yml))
 
-### Deploy ([`deploy.yml`](../blob/master/.github/workflows/deploy.yml))
+Runs on every PR to validate code quality:
 
-- **Triggers**: Push to any branch, manual workflow dispatch
-- **Purpose**: Handles all deployments and commit validation for repository branches
-- **Key Features**:
-    - Uses GitHub environments (`production`/`development`)
-    - Concurrency groups to cancel outdated deployments
-    - Automatic environment selection based on branch
-    - Sets deployment URL for PR linking
-- **Flow**:
-    1. Lint commits
-    2. Deploy to appropriate environment:
-        - master branch → production
-        - other branches → development
+1. Validates commit messages using commitlint
+2. Validates code formatting using Prettier
 
-### PR Checks ([`pr-checks.yml`](../blob/master/.github/workflows/pr-checks.yml))
+## Deployments ([`deploy.yml`](../blob/master/.github/workflows/deploy.yml))
 
-- **Triggers**: Pull request to any branch
-- **Purpose**: Validates commits for PRs from forks
-- **Key Features**:
-    - Only runs commit linting for PRs from forks
-    - Skips linting for PRs from repository branches (already done by deploy.yml)
-    - Works with GitHub's automatic deployment linking
-- **Flow**:
-    1. Check if PR is from fork
-    2. If from fork: Lint commits
-    3. If from repository: Skip (commits already linted by deploy.yml)
-
-## Reusable Workflows
-
-### Vercel Deploy ([`vercel-deploy.yml`](../blob/master/.github/workflows/vercel-deploy.yml))
-
-- **Type**: Reusable workflow
-- **Purpose**: Handles Vercel deployments
-- **Features**:
-    - Supports both production and preview deployments
-    - Pulls environment information
-    - Builds and deploys project artifacts
-    - Returns deployment URL
-
-### CommitLint ([`lint-commits.yml`](../blob/master/.github/workflows/lint-commits.yml))
-
-- **Type**: Reusable workflow
-- **Purpose**: Validates commit messages
-- **Usage**: Called by both deploy and PR workflows
-
-## Deployment Strategy
+Handles all Vercel deployments:
 
 ### Production Deployments
 
-- Triggered by pushes to master
-- Requires clean commit history (checked by deploy.yml)
-- Uses production environment
-- Cancels outdated deployments via concurrency
-- Full build and deploy process
+- Triggered by push to master
+- Deploys to production environment
 
 ### Preview Deployments
 
-- Created by push to non-master branch
-- Requires clean commit history (checked by deploy.yml)
-- Uses development environment
-- Linked to PRs automatically by GitHub
+- Automatic for PRs from internal branches
+- Manual trigger required for external fork PRs (security measure)
+- Deploys to preview environment
 
-## Environment Structure
+## Workflow Details
 
-```
-environments/
-├── production/    # production deployments (master branch)
-└── development/   # preview deployments (all other branches)
-```
+### PR Checks Flow
 
-## Efficiency
+1. PR opened/updated
+2. Validates commit messages
+3. Validates Prettier formatting
 
-### Concurrency
+### Deployment Flow
 
-- Each branch has its own deployment group
-- In-progress deployments cancelled when new commits pushed
-- Prevents queue buildup and resource waste
+1. Triggered by:
+    - Push to master → Production deployment
+    - Internal PR → Automatic preview deployment
+    - External PR → Manual preview deployment (via `workflow_dispatch`)
+2. Builds and deploys to Vercel
+3. Notifies GitHub the deployment URL
 
-### PR Integration
+## Security
 
-- Intelligent commit validation:
-    - Repository branches: Validated on push by deploy.yml
-    - Fork PRs: Validated by pr-checks.yml
-    - No duplicate validation
-- Automatic preview handling:
-    - Preview created on branch push
-    - GitHub automatically links preview to PR
-- Clear deployment status in PR checks
-- Automatic URL linking
+- External PR deployments require manual trigger by trusted collaborators
+- See: https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/
 
-## Usage Examples
+## Concurrency
 
-### Direct Development
-
-1. Push to feature branch
-
-    ```
-    → deploy.yml
-      - Runs commit lint
-      - Creates preview in development environment
-    ```
-
-2. Merge to master
-    ```
-    → deploy.yml
-      - Runs commit lint
-      - Creates production deployment
-    ```
-
-### Pull Request Flow
-
-1. From Repository Branch
-
-    ```
-    → deploy.yml (on push)
-      - Runs commit lint
-      - Creates preview deployment
-    → pr-checks.yml (on PR)
-      - Skips commit lint (already done)
-    ```
-
-2. From Fork
-    ```
-    → pr-checks.yml (on PR)
-      - Runs commit lint
-    ```
-    - Uses deployment from deploy.yml if available
-
-## References
-
-- [GitHub Actions Events](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows)
-- [GitHub Workflow Syntax](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions)
-- [GitHub Reusable Workflows](https://docs.github.com/en/actions/using-workflows/reusing-workflows)
-- [GitHub Environments](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment)
-- [GitHub Actions Concurrency](https://docs.github.com/en/actions/using-jobs/using-concurrency)
-- [Vercel CLI](https://vercel.com/docs/cli)
+- PR checks: Max one run per PR at all times
+- Deployments: Max one deployment per branch/ref at all times
+- Both cancel in-progress runs when new commits pushed
