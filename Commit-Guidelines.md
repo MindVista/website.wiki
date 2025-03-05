@@ -9,6 +9,7 @@ This repository follows modified a [conventional commit](https://www.conventiona
 | `build`    | Changes that affect the build system or dependencies.                                    | `build: update to latest mindfulness package`                 |
 | `ci`       | Changes to continuous integration setup, like configuration files.                       | `ci: add deployment workflow for GitHub Actions`              |
 | `cms`      | Changes to Payload CMS configuration and the like.                                       | `cms: add new pages collection`                               |
+| `test`      | Adding or modifying tests (unit tests, E2E tests, etc.).                                     | `test: add e2e test for contact form submission`                               |
 | `merge`    | Represents any `git merge`.                                                              | `merge: branch 'master' into about-page`                      |
 | `content`  | Adding, updating, or removing website content (text, images, etc.).                      | `content: update About Us page`                               |
 | `feat`     | A new feature or functionality added to the website.                                     | `feat: add search bar to the navigation`                      |
