@@ -2,6 +2,9 @@
 
 For documentation with nowhere else to call home.
 
+## 404 Page Handling
+to be written...
+
 ## Favicon
 
 All related files:
