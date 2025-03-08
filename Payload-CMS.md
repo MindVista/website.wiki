@@ -11,7 +11,7 @@ Unless explicitly stated below, any collection/global does not allow for version
 - **Sponsor Page** _(drafting enabled)_
 
 ## Permissions
-All roles and permissions are defined in [`access.ts`](../src/lib/access.ts).
+All roles and permissions are defined in [`access.ts`](../blob/master/src/lib/access.ts).
 ### Roles
 #### "Console"
 `denyAccess` and `denyAccessField` prevent access to everyone. It effectively blocks a collection/field from being modified on Payload.
