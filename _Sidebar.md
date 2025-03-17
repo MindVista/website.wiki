@@ -6,6 +6,7 @@
 * [Commit Guidelines](./Commit-Guidelines)
 * [Environment Architecture](./Environment-Architecture)
 * [Styling](./Styling)
+* [Images](./Images)
 * [Payload CMS](./Payload-CMS)
 * [Routing](./Routing)
 * [Rendering](./Rendering)
