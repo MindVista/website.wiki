@@ -28,9 +28,6 @@ The example variables set are sufficient to get started with one exception: you 
 > [!TIP]
 > If you need access to any other variables, many of them are self-obtainable and you are expected to provide them yourself. Further information for how to obtain each variable can be found in the example env file. If you need access to variables that aren't self-obtainable, we will be happy to provide them! Email mindvista@atlasgong.dev with subject `[Contributing] Requesting access to environmental variables` and specify in your message which variables you need and for what reasons.
 
-> [!IMPORTANT]  
-> If you modify the database schema, you must create a [migration](https://payloadcms.com/docs/database/migrations#postgres) which will be run when you create a PR. For security purposes, the migration will only be run manually by a staff member, so do not expect changes to occur immediately.
-
 3. **Install dependencies**
 
 ```sh
@@ -75,6 +72,10 @@ npm run start
     2. We use [Playwright](https://playwright.dev/) for E2E testing. These tests will automatically be run on any PR (including drafts). You might also want to run these yourself. For more information, refer to [Playwright's docs](https://playwright.dev/docs/running-tests). E2E tests are located at the top level directory [`e2e`](../blob/master/e2e/).
 
 8. **Commit, push, and create a PR!**
+
+
+> [!IMPORTANT]  
+> If you modify the database schema, you must create a [migration](https://payloadcms.com/docs/database/migrations#postgres) which will be run when you create a PR. For security purposes, the migration will only be run manually by a staff member, so do not expect changes to occur immediately.
 
 ### Troubleshooting
 
