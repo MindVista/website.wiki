@@ -15,7 +15,7 @@ We use three distinct environments: Development, Staging, and Production.
 
 ### Staging
 
-- **Database:** Neon PostgreSQL (branch from production, separate per staging environment)
+- **Database:** Neon PostgreSQL (branch from production, shared across all staging environments)
 - **Storage:** Dedicated S3 bucket (separate from production, shared across all staging environments)
 - **Domain:** Vercel Preview URLs
 - **Purpose:** Testing and verification
