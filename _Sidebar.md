@@ -1,8 +1,10 @@
 # Overview
 * [Home](./)
+* [Getting Started](./#getting-started)
 
 # Documentation
 * [Commit Guidelines](./Commit-Guidelines)
+* [Environment Architecture](./Environment-Architecture)
 * [Styling](./Styling)
 * [Payload CMS](./Payload-CMS)
 * [Routing](./Routing)
