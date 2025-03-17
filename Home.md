@@ -10,6 +10,8 @@ Welcome to the MindVista wiki!
 -   Node.js (see engines in package.json for version)
 -   Docker and Docker Compose
 
+### Steps
+
 1. **Clone the repository**
 
 2. **Set up your environmental variables**
