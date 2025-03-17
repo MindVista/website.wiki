@@ -48,6 +48,6 @@ graph TD
 
 ## Key Points
 
-- Local development uses isolated environment for independent testing
-- Staging automatically reseeds from production for accurate testing
+- Local development uses isolated environment for independent testing and is reseeded using example [data](../blob/master/data/)
+- Staging must be manually reseeded from production for more up-to-date specific testing
 - Production remains isolated with its own dedicated resources
