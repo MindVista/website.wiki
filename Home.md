@@ -71,6 +71,9 @@ npm run start
     1. We use [Vitest](https://vitest.dev/) for unit testing. You can run `npm run test` to "watch" for tests (i.e. run all test suites but watch for changes and rerun tests automatically as files are modified). For more commands, see https://vitest.dev/guide/cli. Unit tests are colocated inside the `app` router.
     2. We use [Playwright](https://playwright.dev/) for E2E testing. These tests will automatically be run on any PR (including drafts). You might also want to run these yourself. For more information, refer to [Playwright's docs](https://playwright.dev/docs/running-tests). E2E tests are located at the top level directory [`e2e`](../blob/master/e2e/).
 
+> [!NOTE]
+> We are currently trying to hit 100% branch coverage. If a test does not exist for a component you have modified, please write relevant unit tests for it. This is not a PR requirement, just an ask.
+
 8. **Commit, push, and create a PR!**
 
 
