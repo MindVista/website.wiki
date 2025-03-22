@@ -13,7 +13,7 @@ We use three distinct environments: Development, Staging, and Production.
 - **Domain:** localhost:port (3000 by default)
 - **Purpose:** Local development and testing
 
-### Staging
+### Staging (a.k.a. "Preview" on Vercel)
 
 - **Database:** Neon PostgreSQL (branch from production, shared across all staging environments)
 - **Storage:** Dedicated S3 bucket (separate from production, shared across all staging environments)
