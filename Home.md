@@ -41,8 +41,8 @@ npm install
 npm run setup:dev
 
 # Optional: Seed database and storage with example data
-npm run sync:db:dev
-npm run sync:storage:dev
+npm run seed:db:dev
+npm run seed:storage:dev
 ```
 
 > [!TIP]
