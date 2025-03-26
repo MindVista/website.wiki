@@ -7,8 +7,8 @@ Welcome to the MindVista wiki!
 
 ### Prerequisites
 
--   Node.js (see engines in package.json for version)
--   Docker and Docker Compose
+-   [Node.js](https://nodejs.org/en/download) (see engines in package.json for version)
+- [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/)
 
 ### Steps
 
