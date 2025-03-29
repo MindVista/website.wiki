@@ -44,9 +44,10 @@ npm run setup:dev
 npm run seed:db:dev
 npm run seed:storage:dev
 ```
+The setup script will start PostgreSQL and LocalStack in Docker containers. You can manage these containers with standard Docker commands or refer to the script's output for common operations like viewing logs.
 
 > [!TIP]
-> The setup script will start PostgreSQL and LocalStack in Docker containers. You can manage these containers with standard Docker commands or refer to the script's output for common operations like viewing logs.
+> If you're using Linux and your Docker setup requires root permissions to run, you may need to postpend the `-- --with-sudo` flag when running `setup:dev` or `seed:db:dev`, but not for `seed:storage:dev`.
 
 The local environment uses:
 
