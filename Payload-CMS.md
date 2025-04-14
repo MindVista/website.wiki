@@ -3,24 +3,6 @@
 This project runs on [Payload CMS](https://payloadcms.com/docs/getting-started/what-is-payload).
 
 ## Migrations
-> [!IMPORTANT]
-> How we handle migrations is a WIP. For the time being, you must follow the instructions below.
-
-Must replace for all enums:
-```sql
-CREATE TYPE "public"."enum_legal_status" AS ENUM('draft', 'published');
-```
-with
-```sql
-DO $$ BEGIN
-  CREATE TYPE "public"."enum_legal_status" AS ENUM('draft', 'published');
-EXCEPTION
-  WHEN duplicate_object THEN null;
-END $$;
-```
-
-> [!TIP]
-> Use an LLM to do this for you. You are responsible for verifying its accuracy.
 
 ## Versioning and Drafts
 
@@ -29,6 +11,8 @@ Unless explicitly stated below, any collection/global does not allow for version
 - **Legal** _(drafting enabled)_
 - **Holistic Wellness Page** _(drafting disabled)_
 - **Sponsor Page** _(drafting enabled)_
+- **Volunteer Page** _(drafting enabled)_
+- **Announcement Bar** _(drafting enabled)_
 
 ## Permissions
 All roles and permissions are defined in [`access.ts`](../blob/master/src/lib/access.ts).
