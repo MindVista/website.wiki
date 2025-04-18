@@ -1,7 +1,7 @@
 For documentation which may no longer be relevant.
 
 # Table of Contents
-- [Conventional Commit Guidelines]() (deprecated in [#172](https://github.com/MindVista/website/pull/172))
+- [Conventional Commit Guidelines](./%5BArchived%5D-Conventional-Commits-Guideline) (deprecated in [#172](https://github.com/MindVista/website/pull/172))
 # Other
 
 ### Bulk Importing to Payload
