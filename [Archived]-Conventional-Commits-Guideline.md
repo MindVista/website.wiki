@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page has been archived as of [#172](https://github.com/MindVista/website/pull/172). We no longer enforce the guidelines below. You are of course free to continue to follow them, but we no longer require it. **Why?** Our use case for the Conventional Commits style doesn't allow us enough flexibility. For the new, simplified, more relaxed guidelines, see our revised [Commit Guidelines](./Commit-Guidelines).
+
 ## Conventional Commit Guidelines
 
 This repository follows modified a [conventional commit](https://www.conventionalcommits.org) guide to keep our commit history clear and structured. Here are the commit types to use:
