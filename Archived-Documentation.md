@@ -1,5 +1,9 @@
 For documentation which may no longer be relevant.
 
+# Table of Contents
+- [Conventional Commit Guidelines]() (deprecated in [#172](https://github.com/MindVista/website/pull/172))
+# Other
+
 ### Bulk Importing to Payload
 
 To (re)import **club** or **resource tags**, modify the `json` files located in [scripts/bulkUpload/tagData/](scripts/bulkUpload/tagData/), then run:
