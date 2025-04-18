@@ -21,5 +21,4 @@
 # Integrations
 * [Mailchimp](./Mailchimp)
 
-# Archive
-* [Archived Documentation](./Archived-Documentation)
+# [Archived Documentation](./Archived-Documentation)
