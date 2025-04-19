@@ -6,8 +6,8 @@ Welcome to the MindVista wiki!
 # Getting Started
 
 ### Prerequisites
-
--   [Node.js](https://nodejs.org/en/download) (see engines in package.json for version)
+- *NIX like system
+- [Node.js](https://nodejs.org/en/download) (see engines in package.json for version)
 - [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/)
 
 ### Steps
@@ -40,7 +40,7 @@ npm install
 # Start Docker containers and initialize services
 npm run setup:dev
 
-# Optional: Seed database and storage with example data
+# Optional (recommended): Seed database and storage with example data
 npm run seed:db:dev
 npm run seed:storage:dev
 ```
