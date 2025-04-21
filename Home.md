@@ -6,7 +6,7 @@ Welcome to the MindVista wiki!
 # Getting Started
 
 ### Prerequisites
-- *NIX like system
+- A Unix-like operating system (e.g., macOS, Linux, or Windows with WSL)
 - [Node.js](https://nodejs.org/en/download) (see engines in package.json for version)
 - [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/)
 
