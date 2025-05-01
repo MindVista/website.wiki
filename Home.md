@@ -78,7 +78,7 @@ npm run start
 8. **Commit, push, and create a PR!**
 See our [Commit Guidelines](./Commit-Guidelines).
 
-> [!IMPORTANT]  
+> [!CAUTION]  
 > If you modify the database schema, you must create a [migration](https://payloadcms.com/docs/database/migrations#postgres) which will be run when you create a PR. For security purposes, the migration will only be run manually by a staff member, so do not expect changes to occur immediately. We have Payload's push mode set to `false` for local development so you are able to test your migrations locally. This also means that you must create and run a migration to see any schema changes, even locally.
 
 ### Troubleshooting
