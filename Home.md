@@ -76,7 +76,7 @@ npm run start
 > We are currently trying to hit 100% branch coverage. If a test does not exist for a component you have modified, please write relevant unit tests for it. This is not a PR requirement, just an ask.
 
 8. **Commit, push, and create a PR!**
-
+See our [Commit Guidelines](./Commit-Guidelines).
 
 > [!IMPORTANT]  
 > If you modify the database schema, you must create a [migration](https://payloadcms.com/docs/database/migrations#postgres) which will be run when you create a PR. For security purposes, the migration will only be run manually by a staff member, so do not expect changes to occur immediately. We have Payload's push mode set to `false` for local development so you are able to test your migrations locally. This also means that you must create and run a migration to see any schema changes, even locally.
