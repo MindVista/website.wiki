@@ -1,5 +1,8 @@
 # Guidelines
 
+> [!IMPORTANT]
+> Separate commits should be made for any CMS changes requiring a migration. E.g. you make a change that requires a migration. First commit the change, then commit the migration. There should be no commits in between.
+
 ### General Rules
 
 - **Atomic Commits**: Each commit should represent a single, specific change, to the best of your ability.
