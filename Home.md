@@ -40,7 +40,7 @@ npm install
 # Start Docker containers and initialize services
 npm run setup:dev
 
-# Optional (recommended): Seed database and storage with example data
+# Seed database and storage with example data
 npm run seed:db:dev
 npm run seed:storage:dev
 ```
